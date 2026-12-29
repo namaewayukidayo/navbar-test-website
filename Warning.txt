@@ -1,0 +1,3 @@
+Hello! I need to tell you about something, this website don't work
+correctly on GitHub pages, I don't know why. First of all - Install source
+and open on your PC(If you want it).
